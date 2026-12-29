@@ -1,4 +1,5 @@
-export const limits = {titulo:[2,160],descripcion:[10,3000],objetivo:[5,1000],requisitos:[5,1500],nombre:[2,120],correo:[1,180],empresa:[0,140],telefono:[0,32],pais:[0,80]};
+// Text travels inside a WhatsApp link, so these stay below what the API itself accepts.
+export const limits = {titulo:[2,160],descripcion:[10,1000],objetivo:[5,500],requisitos:[5,700],nombre:[2,120],correo:[1,180],empresa:[0,140],telefono:[0,32],pais:[0,80]};
 export const deadlines=['flexible','month','quarter','later'];
 export function validateStep(data,step,services){
  const fields=step===0?['servicio']:step===1?['titulo','descripcion','objetivo','requisitos','plazo','presupuesto']:['nombre','correo','empresa','telefono','pais','aceptaPrivacidad'];

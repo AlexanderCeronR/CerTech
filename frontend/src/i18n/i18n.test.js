@@ -34,7 +34,7 @@ for (const { code } of languages) {
   });
 }
 test('all statically used translation keys exist', () => {
-  const paths=['../App.jsx','../components/ContactForm.jsx','../components/ProjectCard.jsx','../components/LanguageSelector.jsx','../components/WhatsAppButton.jsx','./I18nProvider.jsx'];
+  const paths=['../App.jsx','../components/ContactForm.jsx','../components/ProjectCard.jsx','../components/LanguageSelector.jsx','../components/WhatsAppButton.jsx','../components/QuoteWizard.jsx','../components/FounderSection.jsx','./I18nProvider.jsx'];
   for (const path of paths) {
     const source=fs.readFileSync(new URL(path,import.meta.url),'utf8');
     for(const match of source.matchAll(/\bt\('([^']+)'/g))assert.ok(keys.includes(match[1]),path+': '+match[1]);
