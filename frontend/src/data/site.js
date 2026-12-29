@@ -18,8 +18,16 @@ export const budgets = [
   { key: 'large', value: 'Más de $15.000.000 COP' },
 ];
 export const projects = [
-  { name: 'CerTech', url: '#inicio', external: false, previewType: 'certech', features: ['services', 'method', 'contact'] },
-  { name: 'MORA', url: 'https://mora-frontend-two.vercel.app/', external: true, previewType: 'mora', features: ['tables', 'payments', 'analytics', 'roles'] },
-  { name: 'Infinity Apparel', url: 'https://infinityapparel.co/', external: true, previewType: 'infinity', features: ['shopify', 'soon', 'signup'] },
+  { name: 'MORA', url: 'https://mora-frontend-two.vercel.app/', external: true, previewType: 'mora', features: ['tables', 'payments', 'analytics', 'roles'], stack: ['Java 21', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'React', 'Docker'] },
+  { name: 'CerTech', url: '#inicio', external: false, code: 'https://github.com/AlexanderCeronR/CerTech', previewType: 'certech', features: ['services', 'method', 'contact'], stack: ['React', 'Vite', 'Java 21', 'Spring Boot', 'PostgreSQL', 'Flyway'] },
+  { name: 'Infinity Apparel', url: 'https://infinityapparel.co/', external: true, previewType: 'infinity', features: ['shopify', 'soon', 'signup'], stack: ['Shopify'] },
 ];
+// Only technologies that can be verified in the published repositories and sites.
+export const stack = [
+  { key: 'frontend', items: ['React', 'JavaScript', 'Vite', 'HTML', 'CSS'] },
+  { key: 'backend', items: ['Java 21', 'Spring Boot', 'Spring Security', 'JWT', 'REST'] },
+  { key: 'data', items: ['PostgreSQL', 'JPA / Hibernate', 'Flyway'] },
+  { key: 'platform', items: ['Docker', 'Git', 'Cloudflare', 'Vercel', 'Shopify'] },
+];
+export const githubUrl = 'https://github.com/AlexanderCeronR';
 export const contactConfig = { email: '', phone: '', socialLinks: [] };
