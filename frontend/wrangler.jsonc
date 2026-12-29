@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.177.0/config-schema.json",
+  // Worker that serves www.certech.dev. Changing this name deploys to a different site.
+  "name": "fragrant-breeze-7faa",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": { "directory": "./dist" }
+}
