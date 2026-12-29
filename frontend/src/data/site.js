@@ -19,6 +19,7 @@ export const budgets = [
 ];
 export const projects = [
   { name: 'MORA', url: 'https://mora-frontend-two.vercel.app/', external: true, previewType: 'mora', features: ['tables', 'payments', 'analytics', 'roles'], stack: ['Java 21', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'React', 'Docker'] },
+  { name: 'Carsystem360', url: 'https://carsystem-mesa-a03-iv5p.onrender.com/', external: true, previewType: 'carsystem360', features: ['quotes', 'customers', 'advisor', 'dashboard'], stack: ['Python', 'FastAPI', 'SQLite', 'JavaScript', 'Render'] },
   { name: 'CerTech', url: '#inicio', external: false, code: 'https://github.com/AlexanderCeronR/CerTech', previewType: 'certech', features: ['services', 'method', 'contact'], stack: ['React', 'Vite', 'Java 21', 'Spring Boot', 'PostgreSQL', 'Flyway'] },
   { name: 'Infinity Apparel', url: 'https://infinityapparel.co/', external: true, previewType: 'infinity', features: ['shopify', 'soon', 'signup'], stack: ['Shopify'] },
 ];

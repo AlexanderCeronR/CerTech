@@ -2,11 +2,14 @@ import { ArrowUpRight, Check, ShoppingBag } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider.jsx';
 import mora from '../assets/project-mora-1440.webp';
 import moraSmall from '../assets/project-mora-760.webp';
+import carsystem from '../assets/project-carsystem360-1440.webp';
+import carsystemSmall from '../assets/project-carsystem360-760.webp';
 import certech from '../assets/project-certech-1440.webp';
 import certechSmall from '../assets/project-certech-760.webp';
 
 const screenshots = {
   mora: { large: mora, small: moraSmall },
+  carsystem360: { large: carsystem, small: carsystemSmall },
   certech: { large: certech, small: certechSmall },
 };
 
